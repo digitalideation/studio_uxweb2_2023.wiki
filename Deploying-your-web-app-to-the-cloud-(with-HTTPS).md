@@ -27,5 +27,5 @@ For Docker etc.
 
 
 ## Cost
-Cloud services can quickly add up. If you use a credit card, keep a close eye on the cost. Cloud services sometimes offer free tiers for hobby projects without requiring credit cards. Through [Github for education](https://education.github.com/pack) you can also get credit for various services, including domain names and cloud hosting (Heroku, Digital Ocean). This year we received a Google Cloud Educational Grant which gives each students a credit of $25 and allows you to sign up without using a credit card.
+Cloud services can quickly add up. If you use a credit card, keep a close eye on the cost. Cloud services sometimes offer free tiers for hobby projects without requiring credit cards. Through [Github for education](https://education.github.com/pack) you can also get credit for various services, including domain names and cloud hosting (Heroku, Digital Ocean). HSLU has its own cloud resources that you can get for free for university projects. It takes a bit longer than the self-service options of the public cloud providers (such as AWS) but it is free of charge and a an option that I recommend. Request your resources by filling in [this form](https://resource-form.enterpriselab.ch/).
 

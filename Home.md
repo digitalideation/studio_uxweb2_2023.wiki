@@ -5,24 +5,10 @@ Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Appl
 Das Ziel ist es, eine beliebige Anzahl von Maschinen zu benutzen, um Interaktionen zu ermöglichen / ein Spiel oder Ablauf aus Sound und / oder Visuellem zu schaffen.<br/><br/>
 Die Sensoren der mobilen Geräte könnten benutzt werden, um die Applikation auf dem Desktop zu steuern oder Funktionen zu erweitern. Der Abstraktions-/Detaillierungsgrad könnte sich verändern, je nachdem wieviel Platz vorhanden ist.  Die Devices könnten auch als Teil einer Gesamtbildfläche bespielt werden. Auf jedem angeschlossenen Gerät könnte sich die Applikation fortsetzen, antworten, verändern.  Statt eines Chat-Protokolls könnten Informationen über Farben, Proportionen, Sound etc. direkt zwischen den Geräten ausgetauscht werden.<br/><br/>
 
+TODO update
+
 (*) Auf [Illias](https://elearning.hslu.ch/ilias/goto.php?target=file_5330308_download&client_id=hslu) findet ihr einen Artikel des Informationsdesigners Edward Tufte über Layering und Separation von Information in Visualisierungen.
 
-## Deliverables
-Abgabe auf [Ilias](https://elearning.hslu.ch/ilias/goto.php?target=exc_5330305&client_id=hslu) bis am 15. April.
-Gemäss [Dokumentation DI](https://elearning.hslu.ch/ilias/goto.php?target=file_5330309_download&client_id=hslu).
-* Kurzbeschrieb
-* Screenshots
-* Video / Screencast
-* Code als Zip 
-* Link zu Github (optional)
-* Link zur laufenden Applikation (optional)
-
-Zusätzlich Fokus I
-* Architekturdiagramm
-* Sequenzdiagramm von einer wichtigen Kommunikationssequenz
-
-Zusätzlich Fokus D
-* Designentwicklung, Präsentation
 
 # Projekte 2020 und 2021
 ## Auswahl Screenshots
