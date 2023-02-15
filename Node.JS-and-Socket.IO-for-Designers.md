@@ -1,5 +1,5 @@
 Node.JS and Socket.IO for Designers
-Auf der Seite [Protokolle](https://github.com/digitalideation/studio_uxweb2_2022/wiki/Protokolle) findest du etwas Hintergrund zu den beiden Protokollen HTTP und WS. Hier nochmals kurz die Unterschiede.
+Auf der Seite [Protokolle](https://github.com/digitalideation/studio_uxweb2_2023/wiki/Protokolle) findest du etwas Hintergrund zu den beiden Protokollen HTTP und WS. Hier nochmals kurz die Unterschiede.
 
 ## Unterschied HTTP Protokoll und WebSocket Protokoll
 Das Hypertext Transfer Protocol (HTTP, englisch für Hypertext-Übertragungsprotokoll) ist ein zustandsloses Protokoll zur Übertragung von Daten auf der Anwendungsschicht über ein Rechnernetz. Es wird hauptsächlich eingesetzt, um Webseiten (Hypertext-Dokumente) aus dem World Wide Web (WWW) in einen Webbrowser zu laden. Es ist jedoch nicht prinzipiell darauf beschränkt und auch als allgemeines Dateiübertragungsprotokoll sehr verbreitet. 
@@ -11,7 +11,7 @@ Das WebSocket-Protokoll ist ein Netzwerkprotokoll, das entworfen wurde, um eine 
 Zuerst müsst ihr Node installieren und dann arbeiten wir uns gemeinsam durch dieses Tutorial und bauen eine einfache Muster Applikation, die Daten zwischen Geräten überträgt.
 * Node installieren über Website https://nodejs.org/en/
 * https://www.youtube.com/watch?v=bjULmG8fqc8 (Teil 1 - 5)
-* [Musterlösung](https://github.com/digitalideation/studio_uxweb2_2022/tree/main/shiffman_Muster)
+* [Musterlösung](https://github.com/digitalideation/studio_uxweb2_2023/tree/main/shiffman_Muster)
 
 ## Terminal Befehle um ein neues Projekt zu erstellen und Server zu starten
 `npm init` <br/>
