@@ -26,7 +26,6 @@ Link:
 https://hslu-spirale.herokuapp.com<br/>
 **Fabien Jeckelmann**<br/>
 Github: https://github.com/fabjeck/docker-websocket-experiment<br/>
-Website: https://docker.fabien-jeckelmann.me/<br/>
 **Luca Kramer**<br/>
 Github: https://github.com/remarkies/realtime_video_manipulation<br/>
 **André Lergier**<br/>
