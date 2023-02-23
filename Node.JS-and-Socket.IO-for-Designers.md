@@ -13,6 +13,9 @@ Zuerst müsst ihr Node installieren und dann arbeiten wir uns gemeinsam durch di
 * https://www.youtube.com/watch?v=bjULmG8fqc8 (Teil 1 - 5)
 * [Musterlösung](https://github.com/digitalideation/studio_uxweb2_2023/tree/main/shiffman_Muster)
 
+## Kommunikationsdiagramm Shiffman Example
+[[images/DiagrammWebsocketShiffman.png\| width=800px]]<br/>
+
 ## Terminal Befehle um ein neues Projekt zu erstellen und Server zu starten
 `npm init` <br/>
 `npm install express`<br/>
