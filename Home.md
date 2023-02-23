@@ -1,7 +1,7 @@
 Projektbriefing
 
-# Device Dance – Cross-Device Application
-Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Applikationen zu verstehen, was aber, falls sich beliebig Devices zuschalten könnten und die Applikation würde automatisch auf den gesamten verfügbaren Platz reagieren? <br/><br/> Was, wenn Reihenfolge, Grösse und Position der Devices bekannt wäre? <br/><br/> 
+# Cross-Device Applications
+Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Applikationen zu verstehen, was aber, falls sich beliebig Devices zuschalten könnten und die Applikation würde automatisch auf den gesamten verfügbaren Platz reagieren? Was, wenn Reihenfolge, Grösse und Position der Devices bekannt wäre? <br/><br/> 
 Das Design und die Entwicklung von Cross Device Applikationen ist ein aktives Forschungsfeld ([siehe hier](https://github.com/digitalideation/studio_uxweb2_2023/wiki/Introduction-to-cross-device-applications)). Es gibt noch nicht so viele Anwendungen auf dem Markt. Das Studio WebMobile 2 setzt somit bewusst einen Rahmen, der auch Experimente zulässt.
 Das Ziel ist es, eine beliebige Anzahl von Maschinen zu benutzen, um Interaktionen zu ermöglichen / ein Spiel oder Ablauf aus Sound und / oder Visuellem zu schaffen.<br/><br/>
 Die Sensoren der mobilen Geräte könnten benutzt werden, um die Applikation auf dem Desktop zu steuern oder Funktionen zu erweitern. Der Abstraktions-/Detaillierungsgrad könnte sich verändern, je nachdem wieviel Platz vorhanden ist.  Die Devices könnten auch als Teil einer Gesamtbildfläche bespielt werden. Auf jedem angeschlossenen Gerät könnte sich die Applikation fortsetzen, antworten, verändern.  Statt eines Chat-Protokolls könnten Informationen über Farben, Proportionen, Sound etc. direkt zwischen den Geräten ausgetauscht werden.<br/><br/>
@@ -31,7 +31,6 @@ Website: https://docker.fabien-jeckelmann.me/<br/>
 Github: https://github.com/remarkies/realtime_video_manipulation<br/>
 **André Lergier**<br/>
 Github: https://github.com/andre-lergier/hslu-studio-web-2<br/>
-
 **Dariush Mehdiaraghi** <br/>
 Github:         https://github.com/Dariush-Mehdiaraghi/Digital-Orchestra<br/>
 **Giada Rastelli**<br/>

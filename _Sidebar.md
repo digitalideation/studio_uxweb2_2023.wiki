@@ -15,10 +15,16 @@
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Google-Cloud-setup">Google Cloud Setup</a></li>
 </ul></li>
      <li>Design
-     <ul><li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Playful-CSS">Playful CSS</a></li><li><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Op-Art">Op Art</a></li>
+     <ul>
+     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Node.JS-and-Socket.IO-for-Designers">Node.JS and Socket.IO for Designers</a></li>
+     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Protokolle">Protokolle</a></li>
+     </ul>
+     </li>
+     <li>Animations Technologien
+     <ul>
+     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Playful-CSS">Playful CSS</a></li><li><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Op-Art">Op Art</a></li>
      <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Illustrator,-SVG,-SASS">Illustrator, SVG, SASS</a></li>
      <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/CSS-Animationen-per-Javascript-steuern">Javascript Events und CSS</a></li>
-     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Protokolle">Protokolle</a></li>
-     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Node.JS-and-Socket.IO-for-Designers">Node.JS and Socket.IO for Designers</a></li><li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Parametrisierung-und-Transformation">Parametrisierung und Transformation als Gestaltungsmittel</a></li>
+     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Parametrisierung-und-Transformation">Parametrisierung und Transformation als Gestaltungsmittel</a></li>
      <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/p5js-Transformations">P5JS Transformations</a></li></ul> </li>
 </ul>
