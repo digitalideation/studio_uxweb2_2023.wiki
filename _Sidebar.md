@@ -22,7 +22,6 @@
      </li>
      <li>Animations Technologien
      <ul>
-     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Playful-CSS">Playful CSS</a></li><li><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Op-Art">Op Art</a></li>
      <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Illustrator,-SVG,-SASS">Illustrator, SVG, SASS</a></li>
      <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/CSS-Animationen-per-Javascript-steuern">Javascript Events und CSS</a></li>
      <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Parametrisierung-und-Transformation">Parametrisierung und Transformation als Gestaltungsmittel</a></li>
