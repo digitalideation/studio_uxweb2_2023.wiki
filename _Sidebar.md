@@ -4,10 +4,10 @@
     <ul>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Introduction-to-cross-device-applications">Introduction to cross device applications</a>
         </li>
+        <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Interactions-with-cross-device-applications">Interactions with cross device applications</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Protocols">Protocols</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Node.js-and-event-driven-programming">Node.js and event driven programming</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/System-architectures-and-latency">System architectures and latency</a></li>
-        <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Interactions-with-cross-device-applications">Interactions with cross device applications</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Sensors-on-the-web">Sensors on the Web</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Cloud-services">Cloud Services</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2023/wiki/Deploying-your-web-app-to-the-cloud-(with-HTTPS)">Deploying your web app to the cloud (with HTTPS)</a></li>
