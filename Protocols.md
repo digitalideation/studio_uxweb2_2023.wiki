@@ -24,7 +24,7 @@ Try to answer the following questions using the resources listed below. Answer t
 * [HTTP status ranges in a nutshell](https://twitter.com/stevelosh/status/372740571749572610)
 
 ### Postman exercise
-Postman is an app for testing HTTP APIs. You can download it [here](https://www.postman.com/downloads/). Note that you don't need to create an account and sign in if you don't want to. You can still use the app.
+Postman is an app for testing HTTP APIs. You can download it [here](https://www.postman.com/downloads/) or you can [Hopscotch](https://hoppscotch.io/) directly in your browser. Note that you don't need to create an account and sign in if you don't want to. You can still use the app.
 Using Postman do the following exercises:
 * Send an HTTP GET request to known servers, for example http://hslu.ch
    * Inspect the response

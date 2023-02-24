@@ -1,7 +1,7 @@
 ## Your task (optional)
 * Pick any sensor and implement an interaction with your application.
 
-Many sensors of mobile devices can be accessed from the browser. Note that there are differences between different browsers in what they support. You may need to serve your application over HTTPS to access the sensors.
+Many sensors of mobile devices can be accessed from the browser. Note that there are differences between different browsers in what they support. You may need to serve your application over HTTPS to access the sensors or use a USB cable and [enable remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/).
 
 ## Camera
 * [Accessing the camera with getUserMedia](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia).
@@ -36,3 +36,8 @@ Many sensors of mobile devices can be accessed from the browser. Note that there
 * [Can I use](https://caniuse.com/)
 * [What the Web can do today](https://whatwebcando.today/)
 
+## Accessing localhost on Android device uses Chrome remote debugging
+* [Remote debugging (make sure to enable port fowarding)](https://developer.chrome.com/docs/devtools/remote-debugging/)
+
+## Demo application
+* [Demo application shown in class](https://github.com/mhusm/di-sensors)
