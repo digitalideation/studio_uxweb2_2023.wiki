@@ -5,7 +5,7 @@ Node.js is a back-end JavaScript runtime environment. It runs JavaScript outside
 * If you are new to Node.js, use the guide below to learn about and get comfortable with Node.js. You can come back to this guide whenever you need to in your project.
 
 ## Required reading / watching (choose one)
-* [Article: The Node.js event loop](https://nodejs.dev/learn/the-nodejs-event-loop). 
+* [Article: The Node.js event loop](https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/). 
 * [Video: What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ). 
 
 ## Resources
