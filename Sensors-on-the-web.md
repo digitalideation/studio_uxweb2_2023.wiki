@@ -12,7 +12,7 @@ Many sensors of mobile devices can be accessed from the browser. Note that there
 ## Microphone
 * [Recording audio (and video)](https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API/Using_the_MediaStream_Recording_API)
 * [Speech recognition with Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API)
-* [Speech recognition example](https://mdn.github.io/web-speech-api/speech-color-changer/)
+* [Speech recognition example](https://mdn.github.io/dom-examples/web-speech-api/speech-color-changer/)
 
 ## Device motion and orientation
 * [Device orientation](https://developer.mozilla.org/en-US/docs/Web/API/Detecting_device_orientation)
