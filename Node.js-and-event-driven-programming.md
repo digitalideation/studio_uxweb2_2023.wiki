@@ -10,5 +10,5 @@ Node.js is a back-end JavaScript runtime environment. It runs JavaScript outside
 
 ## Resources
 
-* [A comprehensive guide to learning Node.js](https://nodejs.dev/learn)
+* [A comprehensive guide to learning Node.js](https://nodejs.dev/en/learn/)
 * [Event loop tutorial](https://developer.ibm.com/tutorials/learn-nodejs-the-event-loop/). 
